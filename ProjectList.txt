@@ -37,6 +37,7 @@ https://github.com/d-hackmt/8hr-MARATHON
 System Design
 ==============
 gate Smashers:- https://www.youtube.com/watch?v=B3Vxj1VT9-g&list=PLxCzCOWd7aiHanm1nA5_fMwbx5dCNFkDX
+TechPrep : https://www.youtube.com/watch?v=Cg3XIqs_-4c&list=PLRtLu6rCuAlkO-HiER3AKoKkSG5DPp9TX
 
 Gen AI (Python & langchain)
 ========
@@ -114,3 +115,10 @@ https://www.youtube.com/watch?v=QqagUPASVQc
 https://www.youtube.com/watch?v=BpG21SftCrE&t=145s
 
 https://www.youtube.com/watch?v=YivnfXZNlvk&t=1290s
+
+system Design
+=======
+https://a2aprotocol.ai/tools/designed-to-scale
+https://designedtoscale.app/#/latency-throughput/8
+https://designtoscale.org/?lesson=request-lifecycle&step=1
+https://aiatlas.codefirsttech.ai/#/llm-basics/7
