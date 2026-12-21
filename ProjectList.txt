@@ -126,3 +126,56 @@ https://aiatlas.codefirsttech.ai/#/llm-basics/7
 dsa=
 ======
 https://byte-sized-algorithms.vercel.app/#/big-o/1
+
+Bits:
+=========================
+Drive:
+https://drive.google.com/drive/folders/1oy-F4yEJCw_DfyjTy9QsaOpMO-a3yjdR
+
+Bits
+I’d-2025AC05267
+Mettl pwd-Vijay@9542
+
+Hi everyone 👋
+Sharing important access details and support info:
+
+🔹 MS Teams
+Credentials shared over email
+
+User ID: <username>@wilp.bits-pilani.ac.in
+Password: <password>
+
+🔹 Gmail
+
+Username: Shared over email
+Password: <Wp$DDMMYYYY>
+
+🔹 eLearn Portal
+https://elearn.bits-pilani.ac.in/
+
+User ID: <username>@wilp.bits-pilani.ac.in
+Password: <DDMMYYYY>
+
+🔹 Taxila Portal
+https://taxila-aws.bits-pilani.ac.in/my/courses.php
+
+Same credentials as eLearn
+
+🔹 Library Access
+https://my.openathens.net/
+
+Credentials will be shared over email post 25th April
+
+📩 Support Email: support@wilp.bits-pilani.ac.in
+
+Reach out here for:
+
+Course content issues
+Assignment submission issues
+Reverting submitted assignments/quizzes
+eLearn portal issues
+Taxila portal issues
+Library access issues
+MS Teams access issues
+
+Hope this helps 👍
